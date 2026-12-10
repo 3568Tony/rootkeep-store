@@ -29,4 +29,4 @@ su -c 'sh /data/adb/modules/rootkeep_all/bin/rkx cert add /sdcard/Download/a.0'
 
 注意：走的是 GitHub（`raw.githubusercontent.com` 读 JSON、`github.com/.../releases` 下 zip）。车机若连不上 GitHub，这条通道就看不到更新，**不影响任何其它功能**，照旧用 PC 端一键推送或手动装。
 
-（zip RootKeep-AllInOne-2.2.0.zip，3345459 字节，sha256 cf60cf783b6bcc0e6d5e6ce80653ec56f1203bcedaa70ed3382a7a447f6a55a1）
+（zip RootKeep-AllInOne-2.2.0.zip，3345466 字节，sha256 3654a8e204d24c19e36e3f717cf3448debbbf38841f8108ccf9a266f6163d4c2）
