@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "首页去掉快捷入口；SU 命令内置只读快捷键；商城补齐后补 App 图标；更新页不再显示更新记录。",
+  "note": "首页去掉快捷入口；SU 命令内置只读快捷键；商城后补 App 图标已补齐；镜像缓存不再让索引滞后；不再显示更新记录。",
   "size": 7722497,
-  "sha256": "37be6cda8d0b72aca3af6dc66bb735c66fe8b3c85e25e81539a86d531a1f513b",
-  "file": "RootKeep-Car-3.6.0.apk",
+  "sha256": "a29ae9903d50d9b0f2a5cb133dcd5af6e02372fc530e91d7e71f935fb68a67e1",
+  "file": "RootKeep-Car-3.6.1.apk",
   "updated": "2026-12-10",
-  "version": "3.6.0",
-  "vc": 36000,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.6.0.apk"
+  "version": "3.6.1",
+  "vc": 36010,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.6.1.apk"
 }
