@@ -7,15 +7,15 @@
    "id": "rk-selftest",
    "name": "RootKeep 车机端",
    "pkg": "com.rootkeep.box",
-   "ver": "3.5.1",
-   "vc": 35010,
-   "file": "RootKeep-Car-3.5.1.apk",
-   "size": 7660910,
+   "ver": "3.6.0",
+   "vc": 36000,
+   "file": "RootKeep-Car-3.6.0.apk",
+   "size": 7722497,
    "cat": "车机桌面",
-   "desc": "本工具自身：深蓝车标+钥匙新图标，云端一键覆盖升级",
-   "icon": "",
-   "sha256": "0a30e1bcaa1fa30f4ebbcbac2f7fee218fa58edb6ac5356187a503209d6012d8",
-   "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.5.1.apk"
+   "desc": "本工具自身：首页去掉快捷入口，SU 命令内置只读快捷键，商城补齐后补 App 图标",
+   "icon": "rootkeep.png",
+   "sha256": "37be6cda8d0b72aca3af6dc66bb735c66fe8b3c85e25e81539a86d531a1f513b",
+   "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.6.0.apk"
   },
   {
    "id": "litedash-1.11.1",
@@ -609,7 +609,7 @@
    "cat": "系统工具",
    "desc": "AOSP 原生 Settings（含开发者选项/无线调试页）。必须与车机系统同签名并推入 /system/priv-app 才装得上，普通安装会被系统拒绝；本机有 root 才建议折腾。",
    "ext": true,
-   "url": "https://android.googlesource.com/platform/packages/apps/Settings/"
+   "icon": "aosp-settings.png", "url": "https://android.googlesource.com/platform/packages/apps/Settings/"
   },
   {
    "id": "beetle-adb",
@@ -705,7 +705,7 @@
    "size": 286319384,
    "cat": "聊天",
    "desc": "腾讯官方手机版（arm64）。无官方车机横屏版，需在系统设置里强制横屏使用。",
-   "icon": "",
+   "icon": "aosp-settings.png",
    "sha256": "9d9b6c516e8e07e437c81485fde21fe13ce4f61b37d19e793fff40c71be39c0e",
    "url": "https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005032_arm64.apk",
    "up": {
@@ -723,7 +723,7 @@
    "size": 402707432,
    "cat": "聊天",
    "desc": "腾讯官方手机版（arm64）。无官方车机横屏版，需强制横屏。",
-   "icon": "",
+   "icon": "wechat-car.png",
    "sha256": "9620af943ba00d158d92f9ca735598778da7118d247df998126ba9c118e5d213",
    "url": "https://server-m.pp.cn/download/apk?ch=wdj_web&fr=android&appId=566489",
    "up": {
@@ -741,7 +741,7 @@
    "size": 154332912,
    "cat": "聊天",
    "desc": "腾讯官方办公版 QQ（arm64），比 QQ 轻，无广告推送。",
-   "icon": "",
+   "icon": "qq-car.png",
    "sha256": "a6943ae77e1edd2567d7e153e9539f861b30d7ea67913b5ef5dfeaefc456737f",
    "url": "https://server-m.pp.cn/download/apk?ch=wdj_web&fr=android&appId=7461789",
    "up": {
@@ -759,7 +759,7 @@
    "size": 13876762,
    "cat": "音乐",
    "desc": "开源音乐播放器，无广告无统计，多源聚合需自备音源。",
-   "icon": "",
+   "icon": "tim-car.png",
    "sha256": "43d9c3b3402facc0e94743f2c2a41aba4f530156749aa222ac690073d9c3dab2",
    "url": "https://ghproxy.net/https://github.com/lyswhut/lx-music-mobile/releases/download/v1.9.4/lx-music-mobile-v1.9.4-arm64-v8a.apk",
    "up": {
@@ -778,7 +778,7 @@
    "size": 131222508,
    "cat": "音乐",
    "desc": "字节官方音乐 App，免费带广告；竖屏为主，横屏需强制。",
-   "icon": "",
+   "icon": "lx-music.png",
    "sha256": "db40316c88bda17947fa4ec0aa8afd7594875a4f2e553428327b9de30bed387d",
    "url": "https://server-m.pp.cn/download/apk?ch=wdj_web&fr=android&appId=8330567",
    "up": {
@@ -796,7 +796,7 @@
    "size": 153523611,
    "cat": "阅读",
    "desc": "字节官方免费小说 App，带广告；阅读页可横屏。",
-   "icon": "",
+   "icon": "qishui-music.png",
    "sha256": "46f29f25c1c075e87ca808fbf1a5cf6434023ce4236b35f7e3df2e897e8ed247",
    "url": "https://server-m.pp.cn/download/apk?ch=wdj_web&fr=android&appId=8048758",
    "up": {
@@ -814,7 +814,7 @@
    "size": 10679283,
    "cat": "系统",
    "desc": "开源 root 管理框架，v31.1 稳定版。刷入需 Magisk 修补 boot。",
-   "icon": "",
+   "icon": "fanqie-novel.png",
    "sha256": "89cefac0a318afa39fb3880c45c87b036c05bc1ebf02a7a715b7f8d7c26ac6e7",
    "url": "https://ghproxy.net/https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk",
    "up": {
@@ -833,7 +833,7 @@
    "size": 39781935,
    "cat": "文件",
    "desc": "双窗口文件管理 + APK 逆向编辑，官网原包。",
-   "icon": "",
+   "icon": "magisk.png",
    "sha256": "c33d39cc0e4809518b4dad22666cb710537eaf8b77488e81c2d1ca6a51184321",
    "url": "https://pan.mt2.cn/apk/26120347",
    "up": {
@@ -851,7 +851,7 @@
    "size": 47672833,
    "cat": "网络",
    "desc": "mihomo 内核客户端，开源；不含任何订阅或节点配置。",
-   "icon": "",
+   "icon": "mt-manager.png",
    "sha256": "84be4f17a166a966828f1674a5e9a063211e855c6d066d660c72fc7489b053a4",
    "url": "https://ghproxy.net/https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.37/cmfa-2.11.37-meta-arm64-v8a-release.apk",
    "up": {
