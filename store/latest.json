@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "首页只留关键操作；SU 命令内置只读快捷键；撤掉重复单项检测与纯跳转按钮；商城列表直接标已装与可更新；不再显示更新记录。",
-  "size": 7722497,
-  "sha256": "4a9a08d9f121fd4b448d634bbfd9191862c011e0882bf2fb1c576af1d4e1e65e",
-  "file": "RootKeep-Car-3.7.0.apk",
+  "note": "商城新增车机市场（F-Droid 镜像 5069 款）；分类条自动折行不再裁切；顶栏来源改精选/车机市场双胶囊随时切；UA 统一为 F-Droid。",
+  "size": 7730689,
+  "sha256": "b7aef98fb3260914a63efcfd306e11993ae433558150cc5a59a3305589307a85",
+  "file": "RootKeep-Car-3.8.0.apk",
   "updated": "2026-12-10",
-  "version": "3.7.0",
-  "vc": 37000,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.7.0.apk"
+  "version": "3.8.0",
+  "vc": 38000,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.8.0.apk"
 }
