@@ -7,15 +7,15 @@
    "id": "rk-selftest",
    "name": "RootKeep 车机端",
    "pkg": "com.rootkeep.box",
-   "ver": "3.6.1",
-   "vc": 36010,
-   "file": "RootKeep-Car-3.6.1.apk",
+   "ver": "3.7.0",
+   "vc": 37000,
+   "file": "RootKeep-Car-3.7.0.apk",
    "size": 7722497,
    "cat": "车机桌面",
-   "desc": "本工具自身：首页去掉快捷入口，SU 命令内置只读快捷键，商城后补 App 图标已补齐，镜像缓存不再让索引滞后",
+   "desc": "本工具自身：首页只留关键操作，SU 命令内置只读快捷键，撤掉重复的单项检测与纯跳转按钮，商城直接标已装和可更新",
    "icon": "rootkeep.png",
-   "sha256": "a29ae9903d50d9b0f2a5cb133dcd5af6e02372fc530e91d7e71f935fb68a67e1",
-   "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.6.1.apk"
+   "sha256": "5de724c3865eac1e360a0486b3e930bb0f39b00f3d36227480aa27744ed0a584",
+   "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.7.0.apk"
   },
   {
    "id": "litedash-1.11.1",
