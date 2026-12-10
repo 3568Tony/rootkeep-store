@@ -14,7 +14,7 @@
    "cat": "车机桌面",
    "desc": "本工具自身：首页只留关键操作，SU 命令内置只读快捷键，撤掉重复的单项检测与纯跳转按钮，商城直接标已装和可更新",
    "icon": "rootkeep.png",
-   "sha256": "5de724c3865eac1e360a0486b3e930bb0f39b00f3d36227480aa27744ed0a584",
+   "sha256": "4a9a08d9f121fd4b448d634bbfd9191862c011e0882bf2fb1c576af1d4e1e65e",
    "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.7.0.apk"
   },
   {
