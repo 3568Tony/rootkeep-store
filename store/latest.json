@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "左栏功能栏回归；更新页不再显示更新记录；工程解锁统一为本机直连。",
-  "size": 7660910,
-  "sha256": "0a30e1bcaa1fa30f4ebbcbac2f7fee218fa58edb6ac5356187a503209d6012d8",
-  "file": "RootKeep-Car-3.5.1.apk",
+  "note": "首页去掉快捷入口；SU 命令内置只读快捷键；商城补齐后补 App 图标；更新页不再显示更新记录。",
+  "size": 7722497,
+  "sha256": "37be6cda8d0b72aca3af6dc66bb735c66fe8b3c85e25e81539a86d531a1f513b",
+  "file": "RootKeep-Car-3.6.0.apk",
   "updated": "2026-12-10",
-  "version": "3.5.1",
-  "vc": 35010,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.5.1.apk"
+  "version": "3.6.0",
+  "vc": 36000,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.6.0.apk"
 }
