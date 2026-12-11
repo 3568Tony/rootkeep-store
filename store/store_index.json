@@ -7,15 +7,15 @@
       "id": "rk-selftest",
       "name": "RootKeep 车机端",
       "pkg": "com.rootkeep.box",
-      "ver": "3.15.3",
-      "vc": 39077,
-      "file": "RootKeep-Car-3.15.3.apk",
-      "size": 0,
+      "ver": "3.15.4",
+      "vc": 39078,
+      "file": "RootKeep-Car-3.15.4.apk",
+      "size": 16922616,
       "cat": "车机桌面",
-      "desc": "本工具自身：状态格展开可直接去提权/打开Magisk/重新采集，折叠栏箭头不再被裁，商城中文名与车机可用性筛选",
+      "desc": "本工具自身 3.15.4：一键提权链（提权→Zygisk→软重启→验证，失败自动回滚）、Zygisk/LSPosed 内置包离线可刷、钩子页两列",
       "icon": "rootkeep.png",
-      "sha256": "",
-      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.3.apk"
+      "sha256": "6C9EA0B7F7182E9D6E48821FAC45B9A5778575938CFF4BB572A5184CF9EC250D",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.4.apk"
     },
     {
       "id": "litedash-1.11.1",
@@ -862,5 +862,5 @@
       }
     }
   ],
-  "rev": 4
+  "rev": 5
 }
