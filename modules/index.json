@@ -1,14 +1,14 @@
 {
   "schema": 2,
   "name": "RootKeep 云端模块",
-  "updated": "2026-12-11T00:04:26+08:00",
+  "updated": "2026-12-11T08:55:15+08:00",
   "base": "https://gh-proxy.com/https://github.com/3568Tony/rootkeep-store/releases/download/",
   "rawBase": "https://github.com/3568Tony/rootkeep-store/releases/download/",
   "tags": {
     "rootkeep": "split-2.2.0",
     "extra": "extra-1.0"
   },
-  "count": 12,
+  "count": 14,
   "modules": [
     {
       "id": "rootkeep_core",
@@ -165,6 +165,35 @@
       "bytes": 17898,
       "sha256": "9529a8edf930eb663a942260f1dd3138b881e32a7f9cf1a5aa02d8e9a3d5d754",
       "url": "https://gh-proxy.com/https://github.com/3568Tony/rootkeep-store/releases/download/extra-1.0/rootkeep_amap-v2.0.zip"
+    },
+    {
+      "id": "zygisk_next",
+      "name": "Zygisk Next",
+      "ver": "1.5.3",
+      "verCode": 1530,
+      "required": false,
+      "cat": "注入框架",
+      "desc": "独立 Zygisk 注入实现。给不带原生 Zygisk 的 Magisk（Kitsune / 老版本）补注入能力；带原生 Zygisk 的版本不用装，开开关即可。装完需软重启 zygote 才生效。",
+      "file": "zygisk-next-1.5.3.zip",
+      "bytes": 6638473,
+      "sha256": "186A0A26C9FCB895AF1954B42DE831433C23D72D1BD0758B986069154359DB67",
+      "url": "https://gh-proxy.com/https://github.com/3568Tony/rootkeep-store/releases/download/zygisk-lsposed-1.9.2/zygisk-next-1.5.3.zip",
+      "builtin": true
+    },
+    {
+      "id": "lsposed_zygisk",
+      "name": "LSPosed（Zygisk 版）",
+      "ver": "1.9.2",
+      "verCode": 7024,
+      "required": false,
+      "cat": "注入框架",
+      "desc": "最新稳定版 LSPosed 的 Zygisk 通道包（zygisk_lsposed）。依赖 Zygisk 已开启，软重启后在 LSPosed 管理器里勾选作用域。",
+      "file": "lsposed-1.9.2-zygisk.zip",
+      "bytes": 2462055,
+      "sha256": "0EBC6BCB465D1C4B44B7220AB5F0252E6B4EB7FE43DA74650476D2798BB29622",
+      "url": "https://gh-proxy.com/https://github.com/3568Tony/rootkeep-store/releases/download/zygisk-lsposed-1.9.2/lsposed-1.9.2-zygisk.zip",
+      "builtin": true
     }
-  ]
+  ],
+  "rev": 1
 }
