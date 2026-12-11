@@ -14,7 +14,7 @@
    "cat": "车机桌面",
    "desc": "本工具自身 3.16.0：.apks 分包集合走 install-multiple 整批装（不再只写 base.apk）；车友上传条目带来源标注，列表末尾有免责与致谢；商城清单 70 条、版本号全部回填。提权链仍带固件白名单校验、会话幂等与原子锁、日志脱敏。",
    "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/rootkeep.png",
-   "sha256": "7B02F53E2884FBFB261C7855CAB3641D6C80C7B3BE43E929F50C1E2AEB4627D7",
+   "sha256": "30A269E4B856FF888EFB92BA5C68A9F9C367702E3E2333A78B6F440274D03ABD",
    "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.16.0.apk"
   },
   {
@@ -1104,5 +1104,5 @@
    "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/settingsLauncher-1.0.apk"
   }
  ],
- "rev": 31
+ "rev": 32
 }
