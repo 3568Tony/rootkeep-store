@@ -13,7 +13,7 @@
       "size": 16930877,
       "cat": "车机桌面",
       "desc": "本工具自身 3.15.6：一键提权链新增固件白名单校验（防刷错机型，strict 模式可强拦）、按 boot_id+system_server 会话幂等与原子锁（连点/重复下发只跑一次）、失败结论按步分类；日志导出统一脱敏（密码/令牌/授权码打码）",
-      "icon": "rootkeep.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/rootkeep.png",
       "sha256": "2A3E5AD677DA72683DFE6DFC21C73CD2F929CED483AB115A7844EA8B280E6AF4",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.6.apk"
     },
@@ -27,7 +27,7 @@
       "size": 2494897,
       "cat": "车机桌面",
       "desc": "面向车机屏幕的轻量桌面，含导航与多媒体入口，2.4 MB。",
-      "icon": "litedash-1.11.1.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/litedash-1.11.1.png",
       "sha256": "38c1d85778b1f09c5d5841164901e6173dd685e959f9cb64445e915b67d359f2",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/litedash-1.11.1.apk",
       "up": {
@@ -45,7 +45,7 @@
       "size": 1714065,
       "cat": "车机桌面",
       "desc": "Kotlin 车控桌面，含空调、车况、导航卡片。面向领克 / 亿咖通车机，普通车机多半只显示模拟数据。",
-      "icon": "cardesk-2.0.3.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/cardesk-2.0.3.png",
       "sha256": "17376b5ab1daba6e1a9e8ed2e56286054fb2790e862547214cf1cf228fde4134",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/cardesk-2.0.3.apk",
       "up": {
@@ -63,7 +63,7 @@
       "size": 1319062,
       "cat": "车机桌面",
       "desc": "通用车机桌面，横屏优先、大触控区、无谷歌服务，含时钟、天气、媒体控制与快捷 Dock。仅 1.3 MB。",
-      "icon": "dashline-0.3.2.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/dashline-0.3.2.png",
       "sha256": "31a7ee88105489c3ff093cdbb009a3bfb653b15e63d4537410fd693662ec9417",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/dashline-0.3.2.apk",
       "up": {
@@ -81,8 +81,9 @@
       "size": 4252894,
       "cat": "车机桌面",
       "desc": "类 Pixel 桌面，支持图标包与手势操作",
-      "icon": "lawnchair-1.2.0.png",
-      "sha256": "47525c98210fe738414ec2d77d170a51f0ced55ed624499ae2ab9cf804d4865d"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/lawnchair-1.2.0.png",
+      "sha256": "47525C98210FE738414EC2D77D170A51F0CED55ED624499AE2AB9CF804D4865D",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/lawnchair-1.2.0.apk"
     },
     {
       "id": "opentouch-1.0.0",
@@ -94,7 +95,7 @@
       "size": 4521344,
       "cat": "悬浮白点",
       "desc": "极简无广告辅助触控，打开开关并授予悬浮窗权限即可用。",
-      "icon": "opentouch-1.0.0.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/opentouch-1.0.0.png",
       "sha256": "21508d0facb3c0b2a0961fdc3b18c8024ca1dfc98c89b6ac3c050beda5130fef",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/opentouch-1.0.0.apk",
       "up": {
@@ -112,7 +113,7 @@
       "size": 1723130,
       "cat": "悬浮白点",
       "desc": "国产开源悬浮球，中英印三语，带音量、亮度、锁屏快捷键，FOSS 版无广告无统计。",
-      "icon": "quickball-6.2.0-foss.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/quickball-6.2.0-foss.png",
       "sha256": "53c24332369940b68b6d51d03f52e2d0588cd27cffc933b1eb19a1ce853308e5",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/quickball-6.2.0-foss.apk",
       "up": {
@@ -130,7 +131,7 @@
       "size": 1018692,
       "cat": "悬浮白点",
       "desc": "仿 iOS AssistiveTouch 的悬浮球，可拖到屏幕边缘，点开是快捷操作菜单。MIT 协议，仅 1 MB。",
-      "icon": "assistive-menu-tool-1.4.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/assistive-menu-tool-1.4.png",
       "sha256": "b1d422a47949a691a424f4cbc522127a91d2dcd7b25153568eebcc2ff6cbbc22",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/assistive-menu-tool-1.4.apk",
       "up": {
@@ -148,7 +149,7 @@
       "size": 12688611,
       "cat": "应用商店",
       "desc": "最大的开源安卓应用商店官方客户端，所有应用源码可审计。",
-      "icon": "fdroid-1.18.0.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fdroid-1.18.0.png",
       "sha256": "605479594b0b372427ca624840f35de3d65fadfbc9d14acf4904191fa83a0ab5",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/fdroid-1.18.0.apk",
       "up": {
@@ -166,7 +167,7 @@
       "size": 5971935,
       "cat": "应用商店",
       "desc": "现代风格的 F-Droid 客户端，界面更友好，可直连 F-Droid / IzzyOnDroid 仓库装应用。",
-      "icon": "neostore-1.3.3.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/neostore-1.3.3.png",
       "sha256": "4bcdf96667fdc89c357ab4a3a3aea6fb22181e69783427982a2be0707dd347bf",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/neostore-1.3.3.apk",
       "up": {
@@ -184,8 +185,9 @@
       "size": 5997579,
       "cat": "应用商店",
       "desc": "Material 风格 F-Droid 客户端，可装开源应用",
-      "icon": "droidify-0.7.8.png",
-      "sha256": "3e7934ff9b811c2f77794793381241095a02bac2d163bf922cb5a5a0ed25ca82"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/droidify-0.7.8.png",
+      "sha256": "3E7934FF9B811C2F77794793381241095A02BAC2D163BF922CB5A5A0ED25CA82",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/droidify-0.7.8.apk"
     },
     {
       "id": "smarttube-32.93-arm64-tv",
@@ -197,7 +199,7 @@
       "size": 26916510,
       "cat": "电视与视频",
       "desc": "Android TV 视频客户端，10 英尺界面、遥控器操作，专为大屏横屏设计。arm64 专用包。",
-      "icon": "smarttube-32.93-arm64-tv.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/smarttube-32.93-arm64-tv.png",
       "sha256": "75a0fecf3273b1c8520804288f97ccda7d49dd08112e9c0d4e6a59420527f548",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/smarttube-32.93-arm64-tv.apk",
       "up": {
@@ -215,7 +217,7 @@
       "size": 16980865,
       "cat": "电视与视频",
       "desc": "轻量在线视频客户端，无广告、支持后台播放与下载，不依赖谷歌服务。",
-      "icon": "newpipe-0.29.3.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/newpipe-0.29.3.png",
       "sha256": "0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/newpipe-0.29.3.apk",
       "up": {
@@ -233,7 +235,7 @@
       "size": 12114650,
       "cat": "电视与视频",
       "desc": "开源 IPTV 播放器，遥控器友好、原生横屏。只含播放器，需自行导入合法订阅源。",
-      "icon": "tiviate-0.8.4.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/tiviate-0.8.4.png",
       "sha256": "e5188079db93c98b6891f0b3abd70ff27e0ce48bd90a438292af9f6d6449244f",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/tiviate-0.8.4.apk",
       "up": {
@@ -251,7 +253,7 @@
       "size": 11149659,
       "cat": "音乐",
       "desc": "Material You 风格的本地音乐播放器，按专辑 / 艺术家 / 流派浏览，无广告无联网。",
-      "icon": "auxio-4.1.5.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/auxio-4.1.5.png",
       "sha256": "ec3ec539aaac978283d3512af01ce26276959e75e831666231070ce9eb8a7b72",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/auxio-4.1.5.apk",
       "up": {
@@ -269,7 +271,7 @@
       "size": 11115855,
       "cat": "音乐",
       "desc": "本地音乐播放器，支持均衡器、歌词、小组件，无广告。",
-      "icon": "fossify-music-1.8.6.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fossify-music-1.8.6.png",
       "sha256": "bdc2adc4e75399838eebda71b53906902ab7db2df8674d9f8700bb85b17c7b92",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/fossify-music-1.8.6.apk",
       "up": {
@@ -287,7 +289,7 @@
       "size": 17488062,
       "cat": "看图",
       "desc": "看图与相册管理，支持照片视频、相册分组、编辑、回收站。arm64 专用包，体积比通用包小一半。",
-      "icon": "fossify-gallery-1.14.3-arm64.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fossify-gallery-1.14.3-arm64.png",
       "sha256": "9fd3e3ba6843825728872cc9e7ca236450fb207c69fe7423b7aeb83dca42da67",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/fossify-gallery-1.14.3-arm64.apk",
       "up": {
@@ -305,7 +307,7 @@
       "size": 25620886,
       "cat": "计划任务",
       "desc": "功能最全的待办清单，支持重复、提醒、子任务、CalDAV 同步，F-Droid 版不含谷歌服务。",
-      "icon": "tasks-org-15.14.2-fdroid.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/tasks-org-15.14.2-fdroid.png",
       "sha256": "639218b9a1f787be037b71df3954fe1475bc982088a8ea865e067fe02cd16a37",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/tasks-org-15.14.2-fdroid.apk",
       "up": {
@@ -323,7 +325,7 @@
       "size": 8228441,
       "cat": "计划任务",
       "desc": "日历 / 日程表，支持事件提醒与月周日视图，无广告、不申请联网权限。",
-      "icon": "fossify-calendar-1.12.2.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fossify-calendar-1.12.2.png",
       "sha256": "2825816d0a972bd85eb289e556221293fadecfd3179a4a2531bde6f89c6f0238",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/fossify-calendar-1.12.2.apk",
       "up": {
@@ -341,7 +343,7 @@
       "size": 5134322,
       "cat": "计划任务",
       "desc": "大纲式待办与计划表，支持重复任务、提醒、标签，可离线纯文本存储。",
-      "icon": "orgzly-1.8.11.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/orgzly-1.8.11.png",
       "sha256": "a8c8880c2b61f60051cc26be41e3a3a278650559ff8ce0a3f357f6d6c4b9dc92",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/orgzly-1.8.11.apk",
       "up": {
@@ -359,7 +361,7 @@
       "size": 5851611,
       "cat": "浏览器",
       "desc": "隐私优先的浏览器，支持广告拦截、多标签、无痕模式，5.6 MB。",
-      "icon": "smartcookieweb-16.3.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/smartcookieweb-16.3.png",
       "sha256": "3cece15b0cd11b8830e09bc197cb1d2810915692ec807c00ac92a4f90a3edc5a",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/smartcookieweb-16.3.apk",
       "up": {
@@ -377,7 +379,7 @@
       "size": 3326206,
       "cat": "浏览器",
       "desc": "基于系统 WebView 的轻量浏览器，仅 3.2 MB，适合做备用。",
-      "icon": "foss-explorer-17.4.3.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/foss-explorer-17.4.3.png",
       "sha256": "86fd18863942a408594d7ef7e931a301a2e1dc13f305314ee1531ac60f09743a",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/foss-explorer-17.4.3.apk",
       "up": {
@@ -395,7 +397,7 @@
       "size": 5130176,
       "cat": "安装器",
       "desc": "Split APKs Installer，可安装 App Bundle 与分包 APK（.apks / .xapk），车机装不了的应用常用它。",
-      "icon": "sai-4.5.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/sai-4.5.png",
       "sha256": "632ce65cc6cde1fb5704375b18bccffd0bfa4d476385375ab8088bc21f5f8f11",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.10/sai-4.5.apk",
       "up": {
@@ -413,8 +415,9 @@
       "size": 6881897,
       "cat": "工具",
       "desc": "两步验证令牌，支持加密备份导出",
-      "icon": "aegis-3.4.3.png",
-      "sha256": "fa091c91912c0d56ec3553394fac4158f9a9d178e93bcbb35419601d788cb528"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/aegis-3.4.3.png",
+      "sha256": "FA091C91912C0D56EC3553394FAC4158F9A9D178E93BCBB35419601D788CB528",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/aegis-3.4.3.apk"
     },
     {
       "id": "amaze-3.11.5",
@@ -426,8 +429,9 @@
       "size": 11996097,
       "cat": "工具",
       "desc": "轻量开源文件管理器，支持 root 与局域网共享",
-      "icon": "amaze-3.11.5.png",
-      "sha256": "5c533403116d46c413a591e7ebfdabab5f9c1f889f2b644c2c475b6f8c64ebc1"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/amaze-3.11.5.png",
+      "sha256": "5C533403116D46C413A591E7EBFDABAB5F9C1F889F2B644C2C475B6F8C64EBC1",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/amaze-3.11.5.apk"
     },
     {
       "id": "binaryeye-1.66.2",
@@ -439,8 +443,9 @@
       "size": 5272070,
       "cat": "工具",
       "desc": "条码与二维码扫描，无广告无联网依赖",
-      "icon": "binaryeye-1.66.2.png",
-      "sha256": "0288d08ee0da9d62304bf09c864baf5dddf6418976a469a768a3ec7ee57f1cd0"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/binaryeye-1.66.2.png",
+      "sha256": "0288D08EE0DA9D62304BF09C864BAF5DDDF6418976A469A768A3EC7EE57F1CD0",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/binaryeye-1.66.2.apk"
     },
     {
       "id": "breezy-weather-6.2.2",
@@ -452,8 +457,9 @@
       "size": 21755054,
       "cat": "工具",
       "desc": "开源天气，多数据源可切换，无广告",
-      "icon": "breezy-weather-6.2.2.png",
-      "sha256": "20a33a588e884257ab9329fee794d30a9d15ea067f64302c70c69c9adc3c6309"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/breezy-weather-6.2.2.png",
+      "sha256": "20A33A588E884257AB9329FEE794D30A9D15EA067F64302C70C69C9ADC3C6309",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/breezy-weather-6.2.2.apk"
     },
     {
       "id": "fossify-calculator",
@@ -465,8 +471,9 @@
       "size": 7047681,
       "cat": "工具",
       "desc": "科学计算器，含单位与汇率换算",
-      "icon": "fossify-calculator.png",
-      "sha256": "7c5443c22d6d62c67dfe80df33ea9161ff0fa440f92590bcb45d7008b57613ed"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fossify-calculator.png",
+      "sha256": "7C5443C22D6D62C67DFE80DF33EA9161FF0FA440F92590BCB45D7008B57613ED",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/fossify-calculator.apk"
     },
     {
       "id": "fossify-clock",
@@ -478,8 +485,9 @@
       "size": 9110265,
       "cat": "工具",
       "desc": "闹钟、计时器、秒表，大字号适合车机看",
-      "icon": "fossify-clock.png",
-      "sha256": "43cf9f0ec45f1f1ff2df47286622e5b8f3acedaeb07b7f7641b5243dbedca079"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fossify-clock.png",
+      "sha256": "43CF9F0EC45F1F1FF2DF47286622E5B8F3ACEDAEB07B7F7641B5243DBEDCA079",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/fossify-clock.apk"
     },
     {
       "id": "fossify-files-1.6.5",
@@ -491,8 +499,9 @@
       "size": 10033818,
       "cat": "工具",
       "desc": "无广告文件管理器，支持压缩包与根目录浏览",
-      "icon": "fossify-files-1.6.5.png",
-      "sha256": "ba653eade09420992b7d0168febf2bf2b7c0b5392c0c1199a5c2a752d20dc9f4"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fossify-files-1.6.5.png",
+      "sha256": "BA653EADE09420992B7D0168FEBF2BF2B7C0B5392C0C1199A5C2A752D20DC9F4",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/fossify-files-1.6.5.apk"
     },
     {
       "id": "fossify-notes",
@@ -504,8 +513,9 @@
       "size": 9528948,
       "cat": "工具",
       "desc": "极简本地笔记，支持置顶与颜色标记",
-      "icon": "fossify-notes.png",
-      "sha256": "5a56e0e39cc488e1f3b947d3801006d3b7450ec73c67f03195c64c5fd3b6bced"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fossify-notes.png",
+      "sha256": "5A56E0E39CC488E1F3B947D3801006D3B7450EC73C67F03195C64C5FD3B6BCED",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/fossify-notes.apk"
     },
     {
       "id": "fossify-recorder",
@@ -517,8 +527,9 @@
       "size": 7309028,
       "cat": "工具",
       "desc": "本地录音，可后台常驻，支持高码率",
-      "icon": "fossify-recorder.png",
-      "sha256": "4327681aa24a272d85b900344009ea9f4c04f2414e18eb2686c7ebf332a22d78"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fossify-recorder.png",
+      "sha256": "4327681AA24A272D85B900344009EA9F4C04F2414E18EB2686C7EBF332A22D78",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/fossify-recorder.apk"
     },
     {
       "id": "keepassdx-4.6.0",
@@ -530,8 +541,9 @@
       "size": 16926739,
       "cat": "工具",
       "desc": "离线密码库，支持指纹解锁与自动填充",
-      "icon": "keepassdx-4.6.0.png",
-      "sha256": "0fb6f7cdfbda68563e7ee252a292b330e9b911383d8d34331c060d2a24cc2157"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/keepassdx-4.6.0.png",
+      "sha256": "0FB6F7CDFBDA68563E7EE252A292B330E9B911383D8D34331C060D2A24CC2157",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/keepassdx-4.6.0.apk"
     },
     {
       "id": "markor-2026.10.0",
@@ -543,8 +555,9 @@
       "size": 11861047,
       "cat": "工具",
       "desc": "离线 Markdown 笔记，纯文本落盘不联网",
-      "icon": "markor-2026.10.0.png",
-      "sha256": "c105bf5cc9530f7486b984323a185c17086b459a56ec936a5990ceb8da3d8440"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/markor-2026.10.0.png",
+      "sha256": "C105BF5CC9530F7486B984323A185C17086B459A56EC936A5990CEB8DA3D8440",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/markor-2026.10.0.apk"
     },
     {
       "id": "materialfiles-1.7.5",
@@ -556,8 +569,9 @@
       "size": 13747821,
       "cat": "工具",
       "desc": "开源文件管理器，双栏浏览，支持 FTP/SMB 挂载",
-      "icon": "materialfiles-1.7.5.png",
-      "sha256": "f2e7f028fbddf51d7ee90ace27a1ae4b247511e12514d1def6c9e52435feac40"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/materialfiles-1.7.5.png",
+      "sha256": "F2E7F028FBDDF51D7EE90ACE27A1AE4B247511E12514D1DEF6C9E52435FEAC40",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/materialfiles-1.7.5.apk"
     },
     {
       "id": "readyou-0.16.2",
@@ -569,8 +583,9 @@
       "size": 11213788,
       "cat": "工具",
       "desc": "RSS 阅读器，卡片式排版，支持离线缓存",
-      "icon": "readyou-0.16.2.png",
-      "sha256": "a27f6da6961f2d5cd27b515349dc71844a0d20cfacc38b5fc398152fa034ce5e"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/readyou-0.16.2.png",
+      "sha256": "A27F6DA6961F2D5CD27B515349DC71844A0D20CFACC38B5FC398152FA034CE5E",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/readyou-0.16.2.apk"
     },
     {
       "id": "shizuku-13.6.0",
@@ -582,8 +597,9 @@
       "size": 2571773,
       "cat": "工具",
       "desc": "免 root 授权框架，给工具类应用提权",
-      "icon": "shizuku-13.6.0.png",
-      "sha256": "6e273ab0e991c4e79bc8b1bbb9b9dd739ccac1a8712a541a214078886b7b790f"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/shizuku-13.6.0.png",
+      "sha256": "6E273AB0E991C4E79BC8B1BBB9B9DD739CCAC1A8712A541A214078886B7B790F",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/shizuku-13.6.0.apk"
     },
     {
       "id": "v2rayng",
@@ -595,8 +611,9 @@
       "size": 32462388,
       "cat": "工具",
       "desc": "网络代理客户端，arm64 版本，轻量稳定",
-      "icon": "v2rayng.png",
-      "sha256": "00062932a45dfa609c40f02bc7af4753dc9b4811da7ebf675804d66948a6ebd9"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/v2rayng.png",
+      "sha256": "00062932A45DFA609C40F02BC7AF4753DC9B4811DA7EBF675804D66948A6EBD9",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.11/v2rayng.apk"
     },
     {
       "id": "aosp-settings",
@@ -609,7 +626,7 @@
       "cat": "系统工具",
       "desc": "AOSP 原生 Settings（含开发者选项/无线调试页）。必须与车机系统同签名并推入 /system/priv-app 才装得上，普通安装会被系统拒绝；本机有 root 才建议折腾。",
       "ext": true,
-      "icon": "aosp-settings.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/aosp-settings.png",
       "url": "https://android.googlesource.com/platform/packages/apps/Settings/"
     },
     {
@@ -624,7 +641,7 @@
       "desc": "手机/车机互连的图形化 ADB 工具：无线连接、装应用、改 DPI、投屏。免 root 可用，高级功能需付费；请认准官网下载，网上有大量冒牌带广告包。",
       "ext": true,
       "url": "https://jiakechongadb.cn/",
-      "icon": "beetle-adb.png"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/beetle-adb.png"
     },
     {
       "id": "github-mobile",
@@ -638,7 +655,7 @@
       "desc": "GitHub 官方移动端介绍页。官方包只在 Google Play 分发，车机没有 GMS 时请用浏览器开 github.com；想装第三方客户端可搜开源的 FastHub / OctoDroid。",
       "ext": true,
       "url": "https://github.com/mobile",
-      "icon": "github-mobile.png"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/github-mobile.png"
     },
     {
       "id": "qingzhuo",
@@ -652,7 +669,7 @@
       "desc": "轻量清理工具，官方承诺无广告；规则可云端同步、也可自建，有 root 能清得更深。车机上用来清缓存和残留很合适，安装包不到 20 MB。",
       "ext": true,
       "url": "https://tsiojeft.github.io/",
-      "icon": "qingzhuo.png"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/qingzhuo.png"
     },
     {
       "id": "deepal-track",
@@ -666,7 +683,7 @@
       "desc": "深蓝 SL03 / S07 车友社区流出的赛道模式入口，没有统一官方包与固定版本。本站不镜像来路不明的车机固件类 APK，请到 deepal.cc 社区按车型自取，装前先备份。",
       "ext": true,
       "url": "https://deepal.cc/tools.html",
-      "icon": "deepal-track.png"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/deepal-track.png"
     },
     {
       "id": "shafa-car",
@@ -680,7 +697,7 @@
       "desc": "老牌车机应用市场，内置清理/批量卸载/网络检测等工具，横屏原生适配。免费使用但带推广位；装完可当第二个软件源。",
       "ext": true,
       "url": "https://www.shafa.com/car",
-      "icon": "shafa-car.png"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/shafa-car.png"
     },
     {
       "id": "deepal-toolbox",
@@ -694,7 +711,7 @@
       "desc": "深蓝车友整理的车机功能合集（工程模式、隐藏设置、主题等），来源为社区分享，无官方发布渠道与版本号。请从 deepal.cc 或车友群自取，装前确认适配车型与系统版本。",
       "ext": true,
       "url": "https://deepal.cc/",
-      "icon": "deepal-toolbox.png"
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/deepal-toolbox.png"
     },
     {
       "id": "wechat-8.0.80",
@@ -703,16 +720,16 @@
       "ver": "8.0.80",
       "vc": 3220,
       "file": "wechat-8.0.80-arm64.apk",
-      "size": 286319384,
+      "size": 0,
       "cat": "聊天",
       "desc": "腾讯官方手机版（arm64）。无官方车机横屏版，需在系统设置里强制横屏使用。",
-      "icon": "wechat-car.png",
-      "sha256": "9d9b6c516e8e07e437c81485fde21fe13ce4f61b37d19e793fff40c71be39c0e",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/wechat-car.png",
       "url": "https://dldir1v6.qq.com/weixin/android/weixin8080android3220_0x28005032_arm64.apk",
       "up": {
         "type": "self",
         "note": "应用内自更新"
-      }
+      },
+      "ext": true
     },
     {
       "id": "qq-9.3.90",
@@ -721,16 +738,16 @@
       "ver": "9.3.90",
       "vc": 17090,
       "file": "qq-9.3.90-arm64.apk",
-      "size": 402707432,
+      "size": 0,
       "cat": "聊天",
       "desc": "腾讯官方手机版（arm64）。无官方车机横屏版，需强制横屏。",
-      "icon": "qq-car.png",
-      "sha256": "9620af943ba00d158d92f9ca735598778da7118d247df998126ba9c118e5d213",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/qq-car.png",
       "url": "https://server-m.pp.cn/download/apk?ch=wdj_web&fr=android&appId=566489",
       "up": {
         "type": "self",
         "note": "应用内自更新"
-      }
+      },
+      "ext": true
     },
     {
       "id": "tim-4.1.0",
@@ -739,16 +756,16 @@
       "ver": "4.1.0",
       "vc": 4050,
       "file": "tim-4.1.0-arm64.apk",
-      "size": 154332912,
+      "size": 0,
       "cat": "聊天",
       "desc": "腾讯官方办公版 QQ（arm64），比 QQ 轻，无广告推送。",
-      "icon": "tim-car.png",
-      "sha256": "a6943ae77e1edd2567d7e153e9539f861b30d7ea67913b5ef5dfeaefc456737f",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/tim-car.png",
       "url": "https://server-m.pp.cn/download/apk?ch=wdj_web&fr=android&appId=7461789",
       "up": {
         "type": "self",
         "note": "应用内自更新"
-      }
+      },
+      "ext": true
     },
     {
       "id": "lx-music-1.9.4",
@@ -760,9 +777,9 @@
       "size": 13876762,
       "cat": "音乐",
       "desc": "开源音乐播放器，无广告无统计，多源聚合需自备音源。",
-      "icon": "lx-music.png",
-      "sha256": "43d9c3b3402facc0e94743f2c2a41aba4f530156749aa222ac690073d9c3dab2",
-      "url": "https://ghproxy.net/https://github.com/lyswhut/lx-music-mobile/releases/download/v1.9.4/lx-music-mobile-v1.9.4-arm64-v8a.apk",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/lx-music.png",
+      "sha256": "43D9C3B3402FACC0E94743F2C2A41ABA4F530156749AA222AC690073D9C3DAB2",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/lx-music-1.9.4-arm64.apk",
       "up": {
         "type": "github",
         "repo": "lyswhut/lx-music-mobile",
@@ -779,9 +796,9 @@
       "size": 131222508,
       "cat": "音乐",
       "desc": "字节官方音乐 App，免费带广告；竖屏为主，横屏需强制。",
-      "icon": "qishui-music.png",
-      "sha256": "db40316c88bda17947fa4ec0aa8afd7594875a4f2e553428327b9de30bed387d",
-      "url": "https://server-m.pp.cn/download/apk?ch=wdj_web&fr=android&appId=8330567",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/qishui-music.png",
+      "sha256": "DB40316C88BDA17947FA4EC0AA8AFD7594875A4F2E553428327B9DE30BED387D",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/qishui-22.0.0-arm64.apk",
       "up": {
         "type": "self",
         "note": "应用内自更新"
@@ -797,9 +814,9 @@
       "size": 153523611,
       "cat": "阅读",
       "desc": "字节官方免费小说 App，带广告；阅读页可横屏。",
-      "icon": "fanqie-novel.png",
-      "sha256": "46f29f25c1c075e87ca808fbf1a5cf6434023ce4236b35f7e3df2e897e8ed247",
-      "url": "https://server-m.pp.cn/download/apk?ch=wdj_web&fr=android&appId=8048758",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fanqie-novel.png",
+      "sha256": "46F29F25C1C075E87CA808FBF1A5CF6434023CE4236B35F7E3DF2E897E8ED247",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fanqie-7.4.7.32.apk",
       "up": {
         "type": "self",
         "note": "应用内自更新"
@@ -815,9 +832,9 @@
       "size": 10679283,
       "cat": "系统",
       "desc": "开源 root 管理框架，v31.1 稳定版。刷入需 Magisk 修补 boot。",
-      "icon": "magisk.png",
-      "sha256": "89cefac0a318afa39fb3880c45c87b036c05bc1ebf02a7a715b7f8d7c26ac6e7",
-      "url": "https://ghproxy.net/https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/magisk.png",
+      "sha256": "89CEFAC0A318AFA39FB3880C45C87B036C05BC1EBF02A7A715B7F8D7C26AC6E7",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/magisk-31.1.apk",
       "up": {
         "type": "github",
         "repo": "topjohnwu/Magisk",
@@ -834,9 +851,9 @@
       "size": 39781935,
       "cat": "文件",
       "desc": "双窗口文件管理 + APK 逆向编辑，官网原包。",
-      "icon": "mt-manager.png",
-      "sha256": "c33d39cc0e4809518b4dad22666cb710537eaf8b77488e81c2d1ca6a51184321",
-      "url": "https://pan.mt2.cn/apk/26120347",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/mt-manager.png",
+      "sha256": "C33D39CC0E4809518B4DAD22666CB710537EAF8B77488E81C2D1CA6A51184321",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/mt-manager-2.26.12.apk",
       "up": {
         "type": "official",
         "url": "https://mt.cc/download/"
@@ -852,9 +869,9 @@
       "size": 47672833,
       "cat": "网络",
       "desc": "mihomo 内核客户端，开源；不含任何订阅或节点配置。",
-      "icon": "clash-meta.png",
-      "sha256": "84be4f17a166a966828f1674a5e9a063211e855c6d066d660c72fc7489b053a4",
-      "url": "https://ghproxy.net/https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.37/cmfa-2.11.37-meta-arm64-v8a-release.apk",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/clash-meta.png",
+      "sha256": "84BE4F17A166A966828F1674A5E9A063211E855C6D066D660C72FC7489B053A4",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/clash-meta-2.11.37-arm64.apk",
       "up": {
         "type": "github",
         "repo": "MetaCubeX/ClashMetaForAndroid",
@@ -871,7 +888,7 @@
       "size": 27948156,
       "cat": "未分类",
       "desc": "Muviz Edge 2.0.8.0",
-      "icon": "muvizedge-2.0.8.0.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/muvizedge-2.0.8.0.png",
       "sha256": "55dc415fc3ee7f951c28e86c6815143bfa059bc2dca04aa144d7aa24d6e1a33a",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/muvizedge-2.0.8.0.apk"
     },
@@ -885,7 +902,7 @@
       "size": 549355,
       "cat": "未分类",
       "desc": "Control Center 2.24",
-      "icon": "controlcenter-2.24.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/controlcenter-2.24.png",
       "sha256": "d670b169d1e98ff0b06804e52216ef3bcd8054efae38e87104ed5e525674dfed",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/controlcenter-2.24.apk"
     },
@@ -899,7 +916,7 @@
       "size": 67198114,
       "cat": "音乐",
       "desc": "IKUN Music 1.8.7",
-      "icon": "mobile-1.8.7.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/mobile-1.8.7.png",
       "sha256": "0d0c91c84a67a8b425f4fb38ace34c1237006948ae449472e5c15fb1df97f8c7",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/mobile-1.8.7.apk"
     },
@@ -913,7 +930,7 @@
       "size": 27336814,
       "cat": "工具",
       "desc": "FV悬浮球 1.4.9.2",
-      "icon": "fooview-1.4.9.2.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fooview-1.4.9.2.png",
       "sha256": "d7d5edb209767231a02ffc77b143c7b78093f7ac684f2c572e782e0867fd0928",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fooview-1.4.9.2.apk"
     },
@@ -927,7 +944,7 @@
       "size": 39705059,
       "cat": "未分类",
       "desc": "microG 服务 0.3.1.4.240913",
-      "icon": "gms-0.3.1.4.240913.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/gms-0.3.1.4.240913.png",
       "sha256": "68ea7a4fc95fcb81cb1c1278c11c8da8caba5608ecefb6142461c668282a0545",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/gms-0.3.1.4.240913.apk"
     },
@@ -941,7 +958,7 @@
       "size": 3851860,
       "cat": "网络",
       "desc": "VPN 热点 2.15.2-g",
-      "icon": "vpnhotspot-2.15.2-g.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/vpnhotspot-2.15.2-g.png",
       "sha256": "53a8fcad8524ed11b39c53fcf50d20a7f486bb9fb757fecb9a7befef7fdd6cbf",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/vpnhotspot-2.15.2-g.apk"
     },
@@ -955,7 +972,7 @@
       "size": 3723189,
       "cat": "未分类",
       "desc": "MkVoice 1.0",
-      "icon": "mkvoice-1.0.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/mkvoice-1.0.png",
       "sha256": "15359c952b4127cfb18dbce4d101f64f112fb579d37c6e5c7e1262df6dd236a7",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/mkvoice-1.0.apk"
     },
@@ -969,7 +986,7 @@
       "size": 57615703,
       "cat": "未分类",
       "desc": "Telega 2.2.2（分包，4 个 split）",
-      "icon": "messenger-2.2.2.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/messenger-2.2.2.png",
       "sha256": "83aff82660832ea6da5be6f95d27347d0a7c26328e87f93e9bccc1843cd34c33",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/messenger-2.2.2.apks",
       "type": "apks"
@@ -984,7 +1001,7 @@
       "size": 4570915,
       "cat": "工具",
       "desc": "副屏助手 2.1.2",
-      "icon": "applist-2.1.2.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/applist-2.1.2.png",
       "sha256": "f5b167bf464f1bfe8ce8f238ccdecd2e148a509134f07446310d15e8067871a9",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/applist-2.1.2.apk"
     },
@@ -998,7 +1015,7 @@
       "size": 1273013,
       "cat": "工具",
       "desc": "简悬浮 Pro 2.7.6",
-      "icon": "smarttouchpro-2.7.6.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/smarttouchpro-2.7.6.png",
       "sha256": "a3123b8fd55a287e1fe2022d1d3cc9700c0ab2075c16586a23fce42f370f6fdc",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/smarttouchpro-2.7.6.apk"
     },
@@ -1012,7 +1029,7 @@
       "size": 2706720,
       "cat": "工具",
       "desc": "任务栏 7.1.5",
-      "icon": "taskbar-7.1.5.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/taskbar-7.1.5.png",
       "sha256": "c2dfe8e3c64a7e342b4d82abae56116b3190c415eebea625e5d3c03155192c24",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/taskbar-7.1.5.apk"
     },
@@ -1026,7 +1043,7 @@
       "size": 43767027,
       "cat": "工具",
       "desc": "赛道模式 unity.25.03.28",
-      "icon": "saidao-unity.25.03.28.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/saidao-unity.25.03.28.png",
       "sha256": "4fc01db9f9acc7eeb6cbca91e6e60be030faa347a8492094dcebaa8b4fa8fff0",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/saidao-unity.25.03.28.apk"
     },
@@ -1040,7 +1057,7 @@
       "size": 15138306,
       "cat": "工具",
       "desc": "深蓝助手 2.5.8",
-      "icon": "assist-2.5.8.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/assist-2.5.8.png",
       "sha256": "b8dd5d3cca74f240d5ffbb5456d3e615f547c74909a22f5fd0b27210c60b3a0d",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/assist-2.5.8.apk"
     },
@@ -1054,7 +1071,7 @@
       "size": 86388614,
       "cat": "网络",
       "desc": "梯子AI 1.3.0.11",
-      "icon": "newxbrowser-1.3.0.11.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/newxbrowser-1.3.0.11.png",
       "sha256": "548bda1a6a9101bee4188dd97baa87baff3970115fdbfdba58aa8b9e0fee451b",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/newxbrowser-1.3.0.11.apk"
     },
@@ -1068,7 +1085,7 @@
       "size": 787036,
       "cat": "未分类",
       "desc": "后雾灯快闪 1.1.4",
-      "icon": "carplay-1.1.4.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/carplay-1.1.4.png",
       "sha256": "7362a046514d1d5b092c06deff7de457f4a7831381a18d4b724a604223306f7c",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/carplay-1.1.4.apk"
     },
@@ -1082,7 +1099,7 @@
       "size": 15475565,
       "cat": "未分类",
       "desc": "应用管家 1.7.9",
-      "icon": "appmanage-1.7.9.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/appmanage-1.7.9.png",
       "sha256": "6e18c63b9219f0399d7a8b872fe57248773ab7d8b3981bb1ab1198f399d957ae",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/appmanage-1.7.9.apk"
     },
@@ -1096,7 +1113,7 @@
       "size": 53721570,
       "cat": "未分类",
       "desc": "宇宙巡航机 1.0.1.16_beta1",
-      "icon": "spacecraft-1.0.1.16_beta1.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/spacecraft-1.0.1.16_beta1.png",
       "sha256": "c6eb90e9cca72ce779b17a0f00f7b9652bbf5bb8a827fc90fad1502227e2c54d",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/spacecraft-1.0.1.16_beta1.apk"
     },
@@ -1110,10 +1127,10 @@
       "size": 5289104,
       "cat": "车机桌面",
       "desc": "系统设置 1.0",
-      "icon": "settingsLauncher-1.0.png",
+      "icon": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/settingsLauncher-1.0.png",
       "sha256": "56db3328242096a7679531aa11302c6c663ae00c0f371a4e54d9844ca066322a",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/settingsLauncher-1.0.apk"
     }
   ],
-  "rev": 27
+  "rev": 28
 }
