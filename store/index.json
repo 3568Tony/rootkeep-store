@@ -874,7 +874,63 @@
       "icon": "",
       "sha256": "55dc415fc3ee7f951c28e86c6815143bfa059bc2dca04aa144d7aa24d6e1a33a",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/muvizedge-2.0.8.0.apk"
+    },
+    {
+      "id": "controlcenter-2.24",
+      "name": "Control Center",
+      "pkg": "dev.flexy.controlcenter",
+      "ver": "2.24",
+      "vc": 0,
+      "file": "controlcenter-2.24.apk",
+      "size": 549355,
+      "cat": "未分类",
+      "desc": "Control Center 2.24",
+      "icon": "",
+      "sha256": "d670b169d1e98ff0b06804e52216ef3bcd8054efae38e87104ed5e525674dfed",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/controlcenter-2.24.apk"
+    },
+    {
+      "id": "fooview-1.4.9.2",
+      "name": "FV悬浮球",
+      "pkg": "com.fooview.android.fooview",
+      "ver": "1.4.9.2",
+      "vc": 0,
+      "file": "fooview-1.4.9.2.apk",
+      "size": 27336814,
+      "cat": "工具",
+      "desc": "FV悬浮球 1.4.9.2",
+      "icon": "fooview-1.4.9.2.png",
+      "sha256": "d7d5edb209767231a02ffc77b143c7b78093f7ac684f2c572e782e0867fd0928",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/fooview-1.4.9.2.apk"
+    },
+    {
+      "id": "gms-0.3.1.4.240913",
+      "name": "microG 服务",
+      "pkg": "app.revanced.android.gms",
+      "ver": "0.3.1.4.240913",
+      "vc": 0,
+      "file": "gms-0.3.1.4.240913.apk",
+      "size": 39705059,
+      "cat": "未分类",
+      "desc": "microG 服务 0.3.1.4.240913",
+      "icon": "",
+      "sha256": "68ea7a4fc95fcb81cb1c1278c11c8da8caba5608ecefb6142461c668282a0545",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/gms-0.3.1.4.240913.apk"
+    },
+    {
+      "id": "mobile-1.8.7",
+      "name": "IKUN Music",
+      "pkg": "com.ikunshare.music.mobile",
+      "ver": "1.8.7",
+      "vc": 0,
+      "file": "mobile-1.8.7.apk",
+      "size": 67198114,
+      "cat": "音乐",
+      "desc": "IKUN Music 1.8.7",
+      "icon": "",
+      "sha256": "0d0c91c84a67a8b425f4fb38ace34c1237006948ae449472e5c15fb1df97f8c7",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/mobile-1.8.7.apk"
     }
   ],
-  "rev": 6
+  "rev": 7
 }
