@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.16.1：安装器默认允许降级（-d），系统安装器拦截时给明确处置提示；.apks 分包整批装；车友上传条目带来源标注与免责致谢；清单 70 条、vc 全回填。",
-  "size": 16930877,
-  "sha256": "A08598E06B6834CA759CAF51004F2249A18E695D9FEB21A139EEE16685224254",
-  "file": "RootKeep-Car-3.16.1.apk",
+  "note": "3.16.4：所有胶囊与卡片圆角统一为小弧度 14dp，页面骨架统一为固定顶栏 + 20dp 网格 + 1px 分隔线，重点操作按钮才上色（成功整颗绿、失败整颗红），页面品牌图标统一为客户端图标。",
+  "size": 16934973,
+  "sha256": "916e475130a0dc6b03cb4647591ba5f3c0d5c595971976336b44c23a0c8466a1",
+  "file": "RootKeep-Car-3.16.4.apk",
   "updated": "2026-12-11",
-  "version": "3.16.1",
-  "vc": 39100,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.16.1.apk"
+  "version": "3.16.4",
+  "vc": 39103,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.16.4.apk"
 }
