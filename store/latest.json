@@ -1,8 +1,8 @@
 {
   "force": false,
   "note": "3.15.6：提权链加固件白名单（防刷错机型，strict 可强拦）、会话幂等与原子锁（连点/重复下发只跑一次）、失败按步分类；日志导出统一脱敏。",
-  "size": 16926781,
-  "sha256": "4C89D5261428DAF0E554A4E377DF7B39B6B07BABD9A8C52C578B5E0F34C2294D",
+  "size": 16930877,
+  "sha256": "2A3E5AD677DA72683DFE6DFC21C73CD2F929CED483AB115A7844EA8B280E6AF4",
   "file": "RootKeep-Car-3.15.6.apk",
   "updated": "2026-12-12",
   "version": "3.15.6",
