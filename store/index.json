@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "base": "https://raw.githubusercontent.com/3568Tony/rootkeep-store/main/store/",
   "apps": [
     {
       "id": "rk-selftest",
       "name": "RootKeep 车机端",
       "pkg": "com.rootkeep.box",
-      "ver": "3.15.5",
-      "vc": 39079,
-      "file": "RootKeep-Car-3.15.5.apk",
-      "size": 16926712,
+      "ver": "3.15.6",
+      "vc": 39080,
+      "file": "RootKeep-Car-3.15.6.apk",
+      "size": 16926781,
       "cat": "车机桌面",
-      "desc": "本工具自身 3.15.5：应用商城图片点开即全屏看图，双指张开放大、捏合缩小，再点回到缩略图；激活页功能图标与文字统一居中",
+      "desc": "本工具自身 3.15.6：一键提权链新增固件白名单校验（防刷错机型，strict 模式可强拦）、按 boot_id+system_server 会话幂等与原子锁（连点/重复下发只跑一次）、失败结论按步分类；日志导出统一脱敏（密码/令牌/授权码打码）",
       "icon": "rootkeep.png",
-      "sha256": "18A4AEED91D56E00358AA45A6265AAB0B20FF42211A76CF0C25328E3784CE6AF",
-      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.5.apk"
+      "sha256": "4C89D5261428DAF0E554A4E377DF7B39B6B07BABD9A8C52C578B5E0F34C2294D",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.6.apk"
     },
     {
       "id": "litedash-1.11.1",
@@ -1115,5 +1115,5 @@
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/settingsLauncher-1.0.apk"
     }
   ],
-  "rev": 24
+  "rev": 25
 }
