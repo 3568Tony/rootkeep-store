@@ -860,6 +860,20 @@
         "repo": "MetaCubeX/ClashMetaForAndroid",
         "asset": "arm64-v8a"
       }
+    },
+    {
+      "id": "muvizedge-2.0.8.0",
+      "name": "Muviz Edge",
+      "pkg": "com.sparkine.muvizedge",
+      "ver": "2.0.8.0",
+      "vc": 0,
+      "file": "muvizedge-2.0.8.0.apk",
+      "size": 27948156,
+      "cat": "未分类",
+      "desc": "Muviz Edge 2.0.8.0",
+      "icon": "",
+      "sha256": "55dc415fc3ee7f951c28e86c6815143bfa059bc2dca04aa144d7aa24d6e1a33a",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/muvizedge-2.0.8.0.apk"
     }
   ],
   "rev": 6
