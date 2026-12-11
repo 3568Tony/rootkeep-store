@@ -1090,18 +1090,18 @@
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/settingsLauncher-1.0.apk"
     },
     {
-      "id": "box-3.16.1",
+      "id": "box-3.16.4",
       "name": "RootKeep 智控台",
       "pkg": "com.rootkeep.box",
-      "ver": "3.16.1",
-      "vc": 0,
-      "file": "box-3.16.1.apk",
-      "size": 16930877,
+      "ver": "3.16.4",
+      "vc": 39103,
+      "file": "box-3.16.4.apk",
+      "size": 16934973,
       "cat": "系统",
-      "desc": "本工具自身 3.16.1：安装默认带 -d 允许降级（车机已装高版本时不再被拦）；.apks 分包走 install-multiple 整批装；车友上传条目带来源标注，列表末尾有免责与致谢；清单 70 条、版本号全部回填。",
-      "icon": "box-3.16.1.png",
-      "sha256": "a08598e06b6834ca759caf51004f2249a18e695d9feb21a139eee16685224254",
-      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/box-3.16.1.apk"
+      "desc": "本工具自身 3.16.4：全应用圆角统一为 14dp 小弧度，顶栏/页面骨架统一（固定顶栏 + 20dp 网格 + 分隔线），胶囊按钮五态颜色（亮色/忙碌灰/成功绿/失败红）；侧栏与模块页图标统一为客户端同一枚 ic_launcher。",
+      "icon": "box-3.16.4.png",
+      "sha256": "916e475130a0dc6b03cb4647591ba5f3c0d5c595971976336b44c23a0c8466a1",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/box-3.16.4.apk"
     }
   ],
   "rev": 34
