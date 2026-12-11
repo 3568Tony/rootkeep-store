@@ -871,7 +871,7 @@
       "size": 27948156,
       "cat": "未分类",
       "desc": "Muviz Edge 2.0.8.0",
-      "icon": "",
+      "icon": "muvizedge-2.0.8.0.png",
       "sha256": "55dc415fc3ee7f951c28e86c6815143bfa059bc2dca04aa144d7aa24d6e1a33a",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/muvizedge-2.0.8.0.apk"
     },
@@ -885,7 +885,7 @@
       "size": 549355,
       "cat": "未分类",
       "desc": "Control Center 2.24",
-      "icon": "",
+      "icon": "controlcenter-2.24.png",
       "sha256": "d670b169d1e98ff0b06804e52216ef3bcd8054efae38e87104ed5e525674dfed",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/controlcenter-2.24.apk"
     },
@@ -899,7 +899,7 @@
       "size": 67198114,
       "cat": "音乐",
       "desc": "IKUN Music 1.8.7",
-      "icon": "",
+      "icon": "mobile-1.8.7.png",
       "sha256": "0d0c91c84a67a8b425f4fb38ace34c1237006948ae449472e5c15fb1df97f8c7",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/mobile-1.8.7.apk"
     },
@@ -927,7 +927,7 @@
       "size": 39705059,
       "cat": "未分类",
       "desc": "microG 服务 0.3.1.4.240913",
-      "icon": "",
+      "icon": "gms-0.3.1.4.240913.png",
       "sha256": "68ea7a4fc95fcb81cb1c1278c11c8da8caba5608ecefb6142461c668282a0545",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/gms-0.3.1.4.240913.apk"
     },
@@ -941,7 +941,7 @@
       "size": 3851860,
       "cat": "网络",
       "desc": "VPN 热点 2.15.2-g",
-      "icon": "",
+      "icon": "vpnhotspot-2.15.2-g.png",
       "sha256": "53a8fcad8524ed11b39c53fcf50d20a7f486bb9fb757fecb9a7befef7fdd6cbf",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/vpnhotspot-2.15.2-g.apk"
     },
@@ -955,7 +955,7 @@
       "size": 3723189,
       "cat": "未分类",
       "desc": "MkVoice 1.0",
-      "icon": "",
+      "icon": "mkvoice-1.0.png",
       "sha256": "15359c952b4127cfb18dbce4d101f64f112fb579d37c6e5c7e1262df6dd236a7",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/mkvoice-1.0.apk"
     },
@@ -969,7 +969,7 @@
       "size": 57615703,
       "cat": "未分类",
       "desc": "Telega 2.2.2（分包，4 个 split）",
-      "icon": "",
+      "icon": "messenger-2.2.2.png",
       "sha256": "83aff82660832ea6da5be6f95d27347d0a7c26328e87f93e9bccc1843cd34c33",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/messenger-2.2.2.apks",
       "type": "apks"
@@ -1012,7 +1012,7 @@
       "size": 2706720,
       "cat": "工具",
       "desc": "任务栏 7.1.5",
-      "icon": "",
+      "icon": "taskbar-7.1.5.png",
       "sha256": "c2dfe8e3c64a7e342b4d82abae56116b3190c415eebea625e5d3c03155192c24",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/taskbar-7.1.5.apk"
     },
@@ -1040,7 +1040,7 @@
       "size": 15138306,
       "cat": "工具",
       "desc": "深蓝助手 2.5.8",
-      "icon": "",
+      "icon": "assist-2.5.8.png",
       "sha256": "b8dd5d3cca74f240d5ffbb5456d3e615f547c74909a22f5fd0b27210c60b3a0d",
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/assist-2.5.8.apk"
     },
@@ -1115,5 +1115,5 @@
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/settingsLauncher-1.0.apk"
     }
   ],
-  "rev": 26
+  "rev": 27
 }
