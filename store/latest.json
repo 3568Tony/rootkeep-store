@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "商城新增车机市场（F-Droid 镜像 5069 款）；分类条自动折行不再裁切；顶栏来源改精选/车机市场双胶囊随时切；UA 统一为 F-Droid。",
-  "size": 7730689,
-  "sha256": "b7aef98fb3260914a63efcfd306e11993ae433558150cc5a59a3305589307a85",
-  "file": "RootKeep-Car-3.8.0.apk",
-  "updated": "2026-12-10",
-  "version": "3.8.0",
-  "vc": 38000,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/RootKeep-Car-3.8.0.apk"
+  "note": "3.15.4 一键提权链：提权→刷 Zygisk→软重启→验证生效，逐步下结论、失败自动回滚；Zygisk Next 1.5.3 与 LSPosed 1.9.2 已内置（离线可刷、可云端下发）；钩子页改两列。",
+  "size": 16922616,
+  "sha256": "6C9EA0B7F7182E9D6E48821FAC45B9A5778575938CFF4BB572A5184CF9EC250D",
+  "file": "RootKeep-Car-3.15.4.apk",
+  "updated": "2026-12-11",
+  "version": "3.15.4",
+  "vc": 39078,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.4.apk"
 }
