@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.15.4 一键提权链：提权→刷 Zygisk→软重启→验证生效，逐步下结论、失败自动回滚；Zygisk Next 1.5.3 与 LSPosed 1.9.2 已内置（离线可刷、可云端下发）；钩子页改两列。",
-  "size": 16922616,
-  "sha256": "6C9EA0B7F7182E9D6E48821FAC45B9A5778575938CFF4BB572A5184CF9EC250D",
-  "file": "RootKeep-Car-3.15.4.apk",
+  "note": "3.15.5：图片页支持全屏看图（双指缩放、单击回缩略图、大图里直接设壁纸）；激活页按钮图标与文字统一居中、图标尺寸统一。",
+  "size": 16926712,
+  "sha256": "18A4AEED91D56E00358AA45A6265AAB0B20FF42211A76CF0C25328E3784CE6AF",
+  "file": "RootKeep-Car-3.15.5.apk",
   "updated": "2026-12-11",
-  "version": "3.15.4",
-  "vc": 39078,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.4.apk"
+  "version": "3.15.5",
+  "vc": 39079,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.5.apk"
 }
