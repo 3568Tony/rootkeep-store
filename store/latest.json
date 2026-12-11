@@ -2,7 +2,7 @@
   "force": false,
   "note": "3.16.0：.apks 分包集合同步走 install-multiple（不再只装 base 装不上）；车友上传条目加来源标注与免责致谢；商城清单 70 条、versionCode 全部回填。",
   "size": 16930877,
-  "sha256": "7B02F53E2884FBFB261C7855CAB3641D6C80C7B3BE43E929F50C1E2AEB4627D7",
+  "sha256": "30A269E4B856FF888EFB92BA5C68A9F9C367702E3E2333A78B6F440274D03ABD",
   "file": "RootKeep-Car-3.16.0.apk",
   "updated": "2026-12-11",
   "version": "3.16.0",
