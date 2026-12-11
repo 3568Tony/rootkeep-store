@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.16.0：.apks 分包集合同步走 install-multiple（不再只装 base 装不上）；车友上传条目加来源标注与免责致谢；商城清单 70 条、versionCode 全部回填。",
+  "note": "3.16.1：安装器默认允许降级（-d），系统安装器拦截时给明确处置提示；.apks 分包整批装；车友上传条目带来源标注与免责致谢；清单 70 条、vc 全回填。",
   "size": 16930877,
-  "sha256": "30A269E4B856FF888EFB92BA5C68A9F9C367702E3E2333A78B6F440274D03ABD",
-  "file": "RootKeep-Car-3.16.0.apk",
+  "sha256": "A08598E06B6834CA759CAF51004F2249A18E695D9FEB21A139EEE16685224254",
+  "file": "RootKeep-Car-3.16.1.apk",
   "updated": "2026-12-11",
-  "version": "3.16.0",
-  "vc": 39090,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.16.0.apk"
+  "version": "3.16.1",
+  "vc": 39100,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.16.1.apk"
 }
