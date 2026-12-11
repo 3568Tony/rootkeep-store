@@ -7,15 +7,15 @@
       "id": "rk-selftest",
       "name": "RootKeep 车机端",
       "pkg": "com.rootkeep.box",
-      "ver": "3.15.4",
-      "vc": 39078,
-      "file": "RootKeep-Car-3.15.4.apk",
-      "size": 16922616,
+      "ver": "3.15.5",
+      "vc": 39079,
+      "file": "RootKeep-Car-3.15.5.apk",
+      "size": 16926712,
       "cat": "车机桌面",
-      "desc": "本工具自身 3.15.4：一键提权链（提权→Zygisk→软重启→验证，失败自动回滚）、Zygisk/LSPosed 内置包离线可刷、钩子页两列",
+      "desc": "本工具自身 3.15.5：应用商城图片点开即全屏看图，双指张开放大、捏合缩小，再点回到缩略图；激活页功能图标与文字统一居中",
       "icon": "rootkeep.png",
-      "sha256": "6C9EA0B7F7182E9D6E48821FAC45B9A5778575938CFF4BB572A5184CF9EC250D",
-      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.4.apk"
+      "sha256": "18A4AEED91D56E00358AA45A6265AAB0B20FF42211A76CF0C25328E3784CE6AF",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.5.apk"
     },
     {
       "id": "litedash-1.11.1",
@@ -862,5 +862,5 @@
       }
     }
   ],
-  "rev": 5
+  "rev": 6
 }
