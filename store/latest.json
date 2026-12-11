@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.15.5：图片页支持全屏看图（双指缩放、单击回缩略图、大图里直接设壁纸）；激活页按钮图标与文字统一居中、图标尺寸统一。",
-  "size": 16926712,
-  "sha256": "18A4AEED91D56E00358AA45A6265AAB0B20FF42211A76CF0C25328E3784CE6AF",
-  "file": "RootKeep-Car-3.15.5.apk",
-  "updated": "2026-12-11",
-  "version": "3.15.5",
-  "vc": 39079,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.5.apk"
+  "note": "3.15.6：提权链加固件白名单（防刷错机型，strict 可强拦）、会话幂等与原子锁（连点/重复下发只跑一次）、失败按步分类；日志导出统一脱敏。",
+  "size": 16926781,
+  "sha256": "4C89D5261428DAF0E554A4E377DF7B39B6B07BABD9A8C52C578B5E0F34C2294D",
+  "file": "RootKeep-Car-3.15.6.apk",
+  "updated": "2026-12-12",
+  "version": "3.15.6",
+  "vc": 39080,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.6.apk"
 }
