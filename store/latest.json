@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.15.6：提权链加固件白名单（防刷错机型，strict 可强拦）、会话幂等与原子锁（连点/重复下发只跑一次）、失败按步分类；日志导出统一脱敏。",
+  "note": "3.16.0：.apks 分包集合同步走 install-multiple（不再只装 base 装不上）；车友上传条目加来源标注与免责致谢；商城清单 70 条、versionCode 全部回填。",
   "size": 16930877,
-  "sha256": "2A3E5AD677DA72683DFE6DFC21C73CD2F929CED483AB115A7844EA8B280E6AF4",
-  "file": "RootKeep-Car-3.15.6.apk",
-  "updated": "2026-12-12",
-  "version": "3.15.6",
-  "vc": 39080,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.15.6.apk"
+  "sha256": "7B02F53E2884FBFB261C7855CAB3641D6C80C7B3BE43E929F50C1E2AEB4627D7",
+  "file": "RootKeep-Car-3.16.0.apk",
+  "updated": "2026-12-11",
+  "version": "3.16.0",
+  "vc": 39090,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/RootKeep-Car-3.16.0.apk"
 }
