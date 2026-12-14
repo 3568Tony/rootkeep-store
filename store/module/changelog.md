@@ -1,4 +1,17 @@
-# RootKeep 全能模块 v2.2.0
+# RootKeep 全能模块 更新日志
+
+## v2.2.1（2026-12-14，versionCode 221）
+
+适配车机主包 3.17.2 / 39112。持久层脚本回灌改造版，判定与安装链路统一到同一口径：
+
+- `probe.sh`（5482 B）：三端唯一判定口径，两个结论分开给——`RK_CAP=1` 表示拿到 uid0（提权成没成），`RK_VISIBLE=1` 表示 Magisk 生态可见（magiskd + db + Manager + policy 齐）；支持 `--json` 单行输出。
+- `root-install.sh`（2433 B）：静默安装用户 APK，支持 split 分包目录与 `.apks` 集合；默认带 `-d` 允许降级（车机已装高版本不再被拦），`keep/replace` 两种模式。
+- `magisk-align.sh`（5235 B）：修「提权成功但 Magisk 显示无 root」的对齐问题；幂等可反复跑，`--with-shell` 额外授权 adb shell(uid2000)，`--mg-apk` 顺带装 Manager。
+- `root.sh`（9500 B）、`activate.sh`（17536 B）：保活与激活链路改造回灌。
+
+模块包 RootKeep-AllInOne-2.2.1.zip，3,352,742 字节，sha256 7330f695912bf19e9b578610dda88c6b0a32c28a5414ee2c3ec6706831952bb3。
+
+## v2.2.0（versionCode 220）
 
 ### 一、证书命令行化（`rkx cert`）
 
