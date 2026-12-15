@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.17.8：部分功能免 root 化——状态快照改走文件 + Settings API 采集/回滚；应用管理 APK 扫描/删除走普通通道（受限文件回退 root）；壁纸、日志导出沿用系统 API。Root 专属功能（模块/进程/SELinux/OTA/注入/授权/静默安装）保持不变。",
-  "size": 16939198,
-  "sha256": "fb06f361afd8e6b8ec4f3f91144ee588476d1c19159ce86ea60b77c910091fb3",
-  "file": "RootKeep-Car-3.17.8.apk",
+  "note": "3.18.0：扫码传文件完善——内置局域网 HTTP 服务，WiFi/热点/USB 共享网络等可达链路均可互传；传输记录独立卡片框，实时进度条 + 成功/失败反馈，点成功文件跳转打开；全格式支持；主页固定系统设置/开发者选项入口；二维码高纠错，微信/QQ/浏览器均可识别。免 root 专属链路保持不变。",
+  "size": 17172670,
+  "sha256": "9d776894059b035e00eb6871bf28a7a31430a4f185ecb98f7e2a6abcc01f21e4",
+  "file": "RootKeep-Car-3.18.0.apk",
   "updated": "2026-12-15",
-  "version": "3.17.8",
-  "vc": 39118,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.17.8/RootKeep-Car-3.17.8.apk"
+  "version": "3.18.0",
+  "vc": 39120,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.18.0/RootKeep-Car-3.18.0.apk"
 }
