@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.19.1 系统面板与设备标识补全：声音面板(媒体/闹钟/铃声/通知四路音量就地调节、媒体一键静音)；网络面板(SSID/IP/网关/信号dBm/蓝牙/网络类型/飞行模式只读，跳转系统网络与蓝牙设置)；显示面板(亮度调节、深色模式三态、跳转显示设置，不做分辨率/DPI篡改)；设备温控页补全品牌/型号/设备名/编译号/序列号/屏幕密度/CPU ABI。面板只读或可控写入，未提供通道降级显示「—」；root 类功能仍需实机验收。",
-  "size": 17201342,
-  "sha256": "ac67fb9bd07cfd0f37205440984096e8842b794b888179212f2a09b073753717",
-  "file": "RootKeep-Car-3.19.1.apk",
+  "note": "3.19.2 精简冗余面板：移除媒体控制与声音面板入口及页面，清理仅其使用的 MODIFY_AUDIO_SETTINGS 权限；保留网络面板、显示面板与设备温控页设备标识补全。面板只读或可控写入，root 类功能仍需实机验收。",
+  "size": 17197246,
+  "sha256": "f527da3c00c2c713f6f6c60b0da3009847a3be227c4c3a1fd0b5f221638e396c",
+  "file": "RootKeep-Car-3.19.2.apk",
   "updated": "2026-12-15",
-  "version": "3.19.1",
-  "vc": 39131,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.19.1/RootKeep-Car-3.19.1.apk"
+  "version": "3.19.2",
+  "vc": 39132,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.19.2/RootKeep-Car-3.19.2.apk"
 }
