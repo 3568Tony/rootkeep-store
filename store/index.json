@@ -1090,19 +1090,19 @@
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/settingsLauncher-1.0.apk"
     },
     {
-      "id": "box-3.20.2",
+      "id": "box-3.20.3",
       "name": "RootKeep 智控台",
       "pkg": "com.rootkeep.box",
-      "ver": "3.20.2",
-      "vc": 39202,
-      "file": "RootKeep-Car-3.20.2.apk",
-      "size": 17209534,
+      "ver": "3.20.3",
+      "vc": 39203,
+      "file": "RootKeep-Car-3.20.3.apk",
+      "size": 17226046,
       "cat": "系统",
-      "desc": "3.20.2 框架统一收尾：应用商城、授权激活一并内嵌为主页站内页签，切换留在主页框架内，保留品牌带、日志胶囊与执行输出栏；商城广播与线程池在主页销毁时回收；独立 Activity 薄壳仅作外部跳转兜底，启动授权门保持不变。",
+      "desc": "3.20.3 新增四项硬核工具：APK 安全审计（免 root 只读解析签名链、证书指纹、可调试位、高危权限分组）；Magisk 模块管理器补禁用与启用切换；hosts 屏蔽规则管理（改前自动备份、可一键回滚）；OTA 全量包提取（扫描缓存目录复制到 Download，不刷写系统）。界面框架与既有页面保持一致。",
       "icon": "rootkeep.png",
-      "sha256": "4efc6dfbe0094a117cd388926619ed54c9f464f48b09d0b50d95f99bfc9a3f97",
-      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.20.2/RootKeep-Car-3.20.2.apk"
+      "sha256": "e681d1ecb5fa20863a426d178fb73bc903c066f76b147b6c683bcbd739aefb3f",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.20.3/RootKeep-Car-3.20.3.apk"
     }
   ],
-  "rev": 41
+  "rev": 42
 }
