@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.17.7：导航栏两字名（提权 / 钩子 / 激活）补全角空格撑到四字宽，与其它四字导航对齐；沿用 3.17.6 全部外壳统一：品牌带 + 左侧完整导航栏、商城内容标题、更新页单按钮、文件管理快捷目录自动换行。",
+  "note": "3.17.8：部分功能免 root 化——状态快照改走文件 + Settings API 采集/回滚；应用管理 APK 扫描/删除走普通通道（受限文件回退 root）；壁纸、日志导出沿用系统 API。Root 专属功能（模块/进程/SELinux/OTA/注入/授权/静默安装）保持不变。",
   "size": 16939198,
-  "sha256": "771dfdab55fc75661c8e6ebfee2dccab74f82e75a0b90edc048074754dc10c89",
-  "file": "RootKeep-Car-3.17.7.apk",
+  "sha256": "52ba96c24b5f173e4bef07c9dc9b613507de306e9b33ea82af947f7dd1f11307",
+  "file": "RootKeep-Car-3.17.8.apk",
   "updated": "2026-12-15",
-  "version": "3.17.7",
-  "vc": 39117,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.17.7/RootKeep-Car-3.17.7.apk"
+  "version": "3.17.8",
+  "vc": 39118,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.17.8/RootKeep-Car-3.17.8.apk"
 }
