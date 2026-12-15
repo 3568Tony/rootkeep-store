@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.19.2 精简冗余面板：移除媒体控制与声音面板入口及页面，清理仅其使用的 MODIFY_AUDIO_SETTINGS 权限；保留网络面板、显示面板与设备温控页设备标识补全。面板只读或可控写入，root 类功能仍需实机验收。",
-  "size": 17197246,
-  "sha256": "f527da3c00c2c713f6f6c60b0da3009847a3be227c4c3a1fd0b5f221638e396c",
-  "file": "RootKeep-Car-3.19.2.apk",
+  "note": "3.20.0 新增：系统设置直达面板、网络详情补全（MAC/DNS/运营商/已配对蓝牙）、硬件与系统清单、存储分类与残留清理、应用强制停止与清缓存、车辆只读信息页、工程解锁调试状态汇总；面板只读或可控写入，root 类操作仍需实机验收。",
+  "size": 17209534,
+  "sha256": "6467aca2e8a9894216aa3b04cf7f98082bdc30e5b0439844fe113f134d1405bd",
+  "file": "RootKeep-Car-3.20.0.apk",
   "updated": "2026-12-15",
-  "version": "3.19.2",
-  "vc": 39132,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.19.2/RootKeep-Car-3.19.2.apk"
+  "version": "3.20.0",
+  "vc": 39200,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.20.0/RootKeep-Car-3.20.0.apk"
 }
