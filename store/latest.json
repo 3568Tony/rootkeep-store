@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.17.3：工程解锁 / 应用商城 / 使用说明 / 激活四页顶栏统一为共享骨架（品牌图标 + 标题 + 副标题 + 版本胶囊 + 返回胶囊），版本号口径一致；工程解锁改为车型自动识别回填、车架号手动输入后 6 位、日期默认今天。",
-  "size": 16939198,
-  "sha256": "d25fb0421cefbdc7c4bb83fbfbb0b1504509ca0d4013374e0a43c78fe8d170fb",
-  "file": "RootKeep-Car-3.17.3.apk",
-  "updated": "2026-12-14",
-  "version": "3.17.3",
-  "vc": 39113,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.17.3/RootKeep-Car-3.17.3.apk"
+  "note": "3.17.4：工程解锁 / 应用商城 / 使用说明 / 激活四页外壳与主页统一——顶部品牌带（应用图标 + ROOTKEEP + 工具箱副标题 + 型号 / 设置 / 版本 / 返回）+ 左侧竖排完整导航栏（复刻主页 11 项）；页面标题移入内容区顶部；工程解锁车型自动识别回填、车架号手动输入后 6 位、日期默认今天。",
+  "size": 16943294,
+  "sha256": "e45939b7cea392f962d9e7f8c3f4cb7aff628cb6a44d860e1f20e57f27774051",
+  "file": "RootKeep-Car-3.17.4.apk",
+  "updated": "2026-12-15",
+  "version": "3.17.4",
+  "vc": 39114,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.17.4/RootKeep-Car-3.17.4.apk"
 }
