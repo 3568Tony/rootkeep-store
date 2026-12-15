@@ -1090,19 +1090,19 @@
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/settingsLauncher-1.0.apk"
     },
     {
-      "id": "box-3.20.3",
+      "id": "box-3.20.4",
       "name": "RootKeep 智控台",
       "pkg": "com.rootkeep.box",
-      "ver": "3.20.3",
-      "vc": 39203,
-      "file": "RootKeep-Car-3.20.3.apk",
-      "size": 17226046,
+      "ver": "3.20.4",
+      "vc": 39204,
+      "file": "RootKeep-Car-3.20.4.apk",
+      "size": 17221950,
       "cat": "系统",
-      "desc": "3.20.3 新增四项硬核工具：APK 安全审计（免 root 只读解析签名链、证书指纹、可调试位、高危权限分组）；Magisk 模块管理器补禁用与启用切换；hosts 屏蔽规则管理（改前自动备份、可一键回滚）；OTA 全量包提取（扫描缓存目录复制到 Download，不刷写系统）。界面框架与既有页面保持一致。",
+      "desc": "3.20.4 界面整改：去除工程解锁页与调试连接页重复的无线 ADB 状态卡片；统一停用/结束进程等确认弹窗（按钮齐全、圆角卡片、主按钮主色加粗）；扫码传文件操作胶囊等宽、一行排满自动换行。",
       "icon": "rootkeep.png",
-      "sha256": "e681d1ecb5fa20863a426d178fb73bc903c066f76b147b6c683bcbd739aefb3f",
-      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.20.3/RootKeep-Car-3.20.3.apk"
+      "sha256": "74eaab0864654400d8610beb5868d992946f994e5ceaddd1d0d5da4cfcc97660",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.20.4/RootKeep-Car-3.20.4.apk"
     }
   ],
-  "rev": 42
+  "rev": 43
 }
