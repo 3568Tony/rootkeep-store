@@ -2,7 +2,7 @@
 
 | 端 | 版本 | 文件 |
 |---|---|---|
-| 车机端 | 3.18.1 | RootKeep-Car-3.18.1.apk |
+| 车机端 | 3.18.2 | RootKeep-Car-3.18.2.apk |
 | 随身端（手机） | 3.0.4 | RootKeep-Mobile-3.0.4.apk |
 | 电脑端 | 2.6.6 | RootKeep-PC-v2.6.6.exe |
 
