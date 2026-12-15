@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.18.1：扫码传文件入口移到「应用文件」主页（手机互传分组）；系统设置/开发者选项固定在主页侧栏；传输记录独立卡片框、实时进度与成功反馈；全格式支持；二维码高纠错，微信/QQ/浏览器均可识别。免 root 专属链路保持不变。",
-  "size": 17172670,
-  "sha256": "df5edc12d820df910f8926f294e6fa05253edb3800699561f732e3671a5b8c4f",
-  "file": "RootKeep-Car-3.18.1.apk",
+  "note": "3.18.2：扫码传文件批量增强——接收开关、接收目录切换、同名不覆盖；传输记录落盘持久化（重启不丢）、可清空、显示失败原因；网页收发分离、多选上传、图片/音频/视频预览、批量打包下载与批量删除；链路类型提示与连通自检；共享目录 APK 直装（系统安装器会话）；应用管理常用应用置顶；网页暗色/大字适配；主页状态概览汇总（未就绪兜底 + 版本号）。免 root 专属链路保持不变。",
+  "size": 17176766,
+  "sha256": "7be6d822ef2c8ee3fe15761aaf9a07cf3f64fd68e10bc25fa3b31307ab2c0be2",
+  "file": "RootKeep-Car-3.18.2.apk",
   "updated": "2026-12-15",
-  "version": "3.18.1",
-  "vc": 39121,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.18.1/RootKeep-Car-3.18.1.apk"
+  "version": "3.18.2",
+  "vc": 39122,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.18.2/RootKeep-Car-3.18.2.apk"
 }
