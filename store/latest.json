@@ -1,11 +1,11 @@
 {
   "force": false,
-  "note": "3.19.0：配置备份/还原、存储缓存清理、进程内存(RSS)占用排序、字号预览、多车型档案、诊断包导出；后台休眠/恢复、预装批量停用(白名单兜底)、模块完整性自检、自启动管理；温控与只读属性面板、媒体快捷控制；反馈附车型/版本/日志、更新策略；在线配置镜像兜底。免 root 链路不变；root 类功能需实机验收。",
-  "size": 17197246,
-  "sha256": "6db9ee331aa6b7595dc6baaab90e18a72d660d7bd84d0a602230da62eb63878d",
-  "file": "RootKeep-Car-3.19.0.apk",
+  "note": "3.19.1 系统面板与设备标识补全：声音面板(媒体/闹钟/铃声/通知四路音量就地调节、媒体一键静音)；网络面板(SSID/IP/网关/信号dBm/蓝牙/网络类型/飞行模式只读，跳转系统网络与蓝牙设置)；显示面板(亮度调节、深色模式三态、跳转显示设置，不做分辨率/DPI篡改)；设备温控页补全品牌/型号/设备名/编译号/序列号/屏幕密度/CPU ABI。面板只读或可控写入，未提供通道降级显示「—」；root 类功能仍需实机验收。",
+  "size": 17201342,
+  "sha256": "ac67fb9bd07cfd0f37205440984096e8842b794b888179212f2a09b073753717",
+  "file": "RootKeep-Car-3.19.1.apk",
   "updated": "2026-12-15",
-  "version": "3.19.0",
-  "vc": 39130,
-  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.19.0/RootKeep-Car-3.19.0.apk"
+  "version": "3.19.1",
+  "vc": 39131,
+  "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.19.1/RootKeep-Car-3.19.1.apk"
 }
