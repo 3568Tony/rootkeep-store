@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "base": "https://raw.githubusercontent.com/3568Tony/rootkeep-store/main/store/",
   "apps": [
     {
@@ -1090,19 +1090,19 @@
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/settingsLauncher-1.0.apk"
     },
     {
-      "id": "box-3.16.4",
+      "id": "box-3.18.2",
       "name": "RootKeep 智控台",
       "pkg": "com.rootkeep.box",
-      "ver": "3.16.4",
-      "vc": 39103,
-      "file": "box-3.16.4.apk",
-      "size": 16934973,
+      "ver": "3.18.2",
+      "vc": 39122,
+      "file": "RootKeep-Car-3.18.2.apk",
+      "size": 17176766,
       "cat": "系统",
-      "desc": "本工具自身 3.16.4：全应用圆角统一为 14dp 小弧度，顶栏/页面骨架统一（固定顶栏 + 20dp 网格 + 分隔线），胶囊按钮五态颜色（亮色/忙碌灰/成功绿/失败红）；侧栏与模块页图标统一为客户端同一枚 ic_launcher。",
-      "icon": "box-3.16.4.png",
-      "sha256": "916e475130a0dc6b03cb4647591ba5f3c0d5c595971976336b44c23a0c8466a1",
-      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.13/box-3.16.4.apk"
+      "desc": "3.18.2 扫码传文件批量增强：接收开关/目录切换/同名不覆盖，记录落盘持久化可清空、失败原因可见；网页多选上传、图片/音频/视频预览、批量打包下载与删除；链路类型提示与连通自检；APK 直装；常用应用置顶；网页暗色/大字适配；主页状态概览汇总。免 root 链路不变。",
+      "icon": "rootkeep.png",
+      "sha256": "7be6d822ef2c8ee3fe15761aaf9a07cf3f64fd68e10bc25fa3b31307ab2c0be2",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.18.2/RootKeep-Car-3.18.2.apk"
     }
   ],
-  "rev": 34
+  "rev": 35
 }
