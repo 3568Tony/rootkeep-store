@@ -1090,19 +1090,19 @@
       "url": "https://github.com/3568Tony/rootkeep-store/releases/download/store-2026.12.12/settingsLauncher-1.0.apk"
     },
     {
-      "id": "box-3.20.0",
+      "id": "box-3.20.1",
       "name": "RootKeep 智控台",
       "pkg": "com.rootkeep.box",
-      "ver": "3.20.0",
-      "vc": 39200,
-      "file": "RootKeep-Car-3.20.0.apk",
+      "ver": "3.20.1",
+      "vc": 39201,
+      "file": "RootKeep-Car-3.20.1.apk",
       "size": 17209534,
       "cat": "系统",
-      "desc": "3.20.0 新增：系统设置直达面板、网络详情补全（MAC/DNS/运营商/已配对蓝牙）、硬件与系统清单、存储分类与残留清理、应用强制停止与清缓存、车辆只读信息页、工程解锁调试状态汇总；面板只读或可控写入，root 类操作仍需实机验收。",
+      "desc": "3.20.1 框架统一：工程解锁、使用说明内嵌为主页站内页签，沿用主页日志栏与执行输出栏；商城、激活保留独立 Shell 页；工程解锁/使用说明 Activity 薄壳复用同一内容视图，消除重复逻辑。",
       "icon": "rootkeep.png",
-      "sha256": "6467aca2e8a9894216aa3b04cf7f98082bdc30e5b0439844fe113f134d1405bd",
-      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.20.0/RootKeep-Car-3.20.0.apk"
+      "sha256": "2a7fda2ab3220597085b48ccb4fbcefe321140c9b46ce67ef0dfcee7c2b79d81",
+      "url": "https://github.com/3568Tony/rootkeep-store/releases/download/car-3.20.1/RootKeep-Car-3.20.1.apk"
     }
   ],
-  "rev": 39
+  "rev": 40
 }
