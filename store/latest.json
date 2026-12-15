@@ -2,7 +2,7 @@
   "force": false,
   "note": "3.17.8：部分功能免 root 化——状态快照改走文件 + Settings API 采集/回滚；应用管理 APK 扫描/删除走普通通道（受限文件回退 root）；壁纸、日志导出沿用系统 API。Root 专属功能（模块/进程/SELinux/OTA/注入/授权/静默安装）保持不变。",
   "size": 16939198,
-  "sha256": "52ba96c24b5f173e4bef07c9dc9b613507de306e9b33ea82af947f7dd1f11307",
+  "sha256": "fb06f361afd8e6b8ec4f3f91144ee588476d1c19159ce86ea60b77c910091fb3",
   "file": "RootKeep-Car-3.17.8.apk",
   "updated": "2026-12-15",
   "version": "3.17.8",
